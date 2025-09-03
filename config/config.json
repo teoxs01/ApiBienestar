@@ -14,7 +14,7 @@
     "dialect": "mysql"
   },
   "production": {
-    "username": "adso2873707",
+    "username": "aadso2873707",
     "password": "L6X4fAF2afzyPLXJqhlo07DbCVIZFKUs",
     "database": "mibienestarsena_k211",
     "host": "dpg-d2qj496r433s73ectrm0-a",
